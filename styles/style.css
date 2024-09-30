@@ -93,6 +93,7 @@ header nav {
 	bottom: 40em;
 	transition: 1s;
 	padding-top: 0;
+	width: 100%;
 }
 
 header nav button{
