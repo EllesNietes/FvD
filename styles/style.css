@@ -103,7 +103,7 @@ header nav button{
 
 @media (max-width: 60em) {
 	header nav {
-		translate: 0% -1000%;
+		translate: 0% -2000%;
 	}
 }
   
@@ -282,7 +282,7 @@ section:nth-of-type(1) article{
 	border-radius: 1em;
 }
 
-@media (min-width: 60em){
+@media (min-width: 68em){
 	section:nth-of-type(1) article{
 		position: relative;
 		z-index: 1;
@@ -325,13 +325,11 @@ p {
 
 
 @font-face {
-	font-family: "Speedee Bold";
-	src: url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.eot");
-	src: url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.eot?#iefix")format("embedded-opentype"),
-	url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.woff2")format("woff2"),
-	url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.woff")format("woff"),
-	url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.ttf")format("truetype"),
-	url("https://db.onlinewebfonts.com/t/827d075b1538829cc0db75696e4d5fa2.svg#Speedee Bold")format("svg");
+    font-family: "Speedee Bold";
+    src: url("../Speedee_Bold.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 } /*Icons made from <a href="https://www.onlinewebfonts.com/icon">svg icons</a>is licensed by CC BY 4.0*/
 /*Dafont. (2024, March 15). McDonald’s Font. Dafont Free. https://www.dafontfree.io/mcdonalds-font/*/
 
